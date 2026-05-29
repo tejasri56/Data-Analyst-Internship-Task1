@@ -1,0 +1,16 @@
+Task 1: Data Cleaning and Preprocessing
+
+Steps Performed:
+1. Loaded dataset using pandas
+2. Checked missing values
+3. Filled missing values in director column
+4. Removed duplicate rows
+5. Standardized text formatting
+6. Renamed column names
+7. Converted date format
+8. Saved cleaned dataset
+
+Tools Used:
+- Python
+- Pandas
+- VS Code
